@@ -6,4 +6,5 @@
     * [Heal](https://github.com/staFF6773/epicplugin/wiki/Commands#heal)
     * [Repair](https://github.com/staFF6773/epicplugin/wiki/Commands#repair)
 * [Configuration](https://github.com/staFF6773/epicplugin/wiki/Configuration)
+* [FAQ](https://github.com/staFF6773/epicplugin/wiki/FAQ)
 * [Discord](https://discord.gg/WS89bmyuD9)
