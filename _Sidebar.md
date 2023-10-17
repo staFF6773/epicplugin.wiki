@@ -4,5 +4,6 @@
     * [Nopvp](https://github.com/staFF6773/epicplugin/wiki/Commands#nopvp)
     * [Reload](https://github.com/staFF6773/epicplugin/wiki/Commands#reload)
     * [Heal](https://github.com/staFF6773/epicplugin/wiki/Commands#heal)
+    * [Repair](https://github.com/staFF6773/epicplugin/wiki/Commands#repair)
 * [Configuration](https://github.com/staFF6773/epicplugin/wiki/Configuration)
 * [Discord](https://discord.gg/WS89bmyuD9)
