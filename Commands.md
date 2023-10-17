@@ -26,6 +26,14 @@ Examples:
 
 Usage: `epicplugin:heal [Player]`
 
-Permission: epicplugin.heal
+Permission: `epicplugin.heal`
 
 Description: Regenerates players' hearts and food with a customized cooldown
+
+## Repair
+
+Usage: `epicplugin:repair [item]`
+
+Permission: `epicplugin.repair`
+
+Description: Repair the item in your hand
