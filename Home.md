@@ -6,3 +6,5 @@ Epicplugin allows you to have a better pvp experience with its /nopvp <off | on>
 
 [Commands](https://github.com/staFF6773/epicplugin/wiki/Commands) - Usage and permission information for every command, complete with examples.
 
+[FAQ](https://github.com/staFF6773/epicplugin/wiki/FAQ) - Find answers to common questions, and known solutions to possible issues.
+
