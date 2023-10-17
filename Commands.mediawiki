@@ -1,5 +1,3 @@
-# Epicplugin Commands
-
 ## nopvp
 
 Usage: `nopvp [off/on]`
