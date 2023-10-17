@@ -1,6 +1,6 @@
 * [Home](https://github.com/staFF6773/epicplugin/wiki)
 * [Installing](https://github.com/staFF6773/epicplugin/releases)
-* [Commands](https://github.com/pop4959/Chunky/wiki/Commands)
+* [Commands](https://github.com/staFF6773/epicplugin/wiki/Commands)
     * [Nopvp](https://github.com/staFF6773/epicplugin/wiki/Commands#nopvp)
     * [Reload](https://github.com/staFF6773/epicplugin/wiki/Commands#reload)
     * [Heal](https://github.com/staFF6773/epicplugin/wiki/Commands#heal)
