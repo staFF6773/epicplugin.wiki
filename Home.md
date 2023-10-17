@@ -4,3 +4,5 @@ Epicplugin allows you to have a better pvp experience with its /nopvp <off | on>
 
 [Installing](https://github.com/staFF6773/epicplugin/releases) - Official download sources and installation instructions.
 
+[Commands](https://github.com/staFF6773/epicplugin/wiki/Commands) - Usage and permission information for every command, complete with examples.
+
