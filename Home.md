@@ -2,7 +2,7 @@
 
 Epicplugin allows you to have a better pvp experience with its /nopvp <off | on> command.
 
-[Premium] (https://github.com/staFF6773/epicplugin/wiki/Premium) - Official Wiki of the Premium version of the plugin
+[Premium](https://github.com/staFF6773/epicplugin/wiki/Premium) - Official Wiki of the Premium version of the plugin
 
 [Installing](https://github.com/staFF6773/epicplugin/releases) - Official download sources and installation instructions.
 
